@@ -149,6 +149,14 @@ Separable convolution is 7.6x more efficient than normal convolution.
 
 Paper: [Xception: Deep Learning with Depthwise Separable Convolutions, F. Chollet](https://arxiv.org/pdf/1610.02357.pdf)
 
+### Grouped convolution
+
+- https://blog.yani.io/filter-group-tutorial/
+
+### Shuffled grouped convolution
+
+- https://arxiv.org/pdf/1707.01083.pdf
+
 ## x86 implementations
 
 ## Cuda implementations
@@ -156,9 +164,6 @@ Paper: [Xception: Deep Learning with Depthwise Separable Convolutions, F. Cholle
 ## ARM implementations
 
 ## Related
-
-  - Grouped Convolution
-    - https://blog.yani.io/filter-group-tutorial/
 
   - Integral Image or [Summed Area Table](https://en.wikipedia.org/wiki/Summed-area_table), a data structure to quickly compute the sum of values of rectangular subsection of an image (O(1) complexity)
       - [Explanation](https://computersciencesource.wordpress.com/2010/09/03/computer-vision-the-integral-image/)
