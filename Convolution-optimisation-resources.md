@@ -33,6 +33,19 @@ Cross-correlation is simpler as iteration is done in a natural way however for s
 convolution has the nice property of being commutative in the Fourier domain, meaning that you can
 precompute and fuse convolution kernels before applying them.
 
+We will use convolution for the rest of this document.
+
+## Computational complexity
+
+A naive convolution of a matrix MxN with a filter k<sub>1</sub>xk<sub>2</sub> has a computational complexity of
+O(MNk<sub>1</sub>k<sub>2</sub>) with data requirements of O(MN). So theoretically like GEMM (matrix multiplication also called dense, linear or affine layer) and unlike many other
+deep learning operations, convolutions are compute-bound and not memory-bound.
+
+See [roofline model](http://crd.lbl.gov/departments/computer-science/PAR/research/roofline/introduction/)
+http://crd.lbl.gov/assets/Uploads/FTG/Projects/Roofline/_resampled/ResizedImage600300-rooflineai.png
+
+Concretely that means that by using register blocking and cache blocking techniques to keep data in CPU cache we can seriously improve CPU performance similar compared to a naive implementation.
+
 ## Overview of convolution techniques
 
 ### Direct convolution
