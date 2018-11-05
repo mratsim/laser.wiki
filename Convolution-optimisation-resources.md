@@ -155,13 +155,27 @@ Papers:
   - EffNet: an efficient structure for convolutional neural networks [[1801.06434]](https://arxiv.org/pdf/1801.06434.pdf)
       - [Keras implementation](https://github.com/arthurdouillard/keras-effnet)
 
-### Grouped convolution
+### Non-exact convolution schemes
 
+This section gathers convolution schemes that are deep-learning specific and cannot be re-used for signal processing,
+as their results is not equivalent to the convolution mathematical definition
+
+#### Grouped convolution
+
+- [AlexNet, Krizhevsky et al](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) and One weird trick to parallelize CNN [[1404.5997]](https://arxiv.org/pdf/1404.5997.pdf)
 - https://blog.yani.io/filter-group-tutorial/
 
-### Shuffled grouped convolution
+#### Shuffled grouped convolution
 
-- https://arxiv.org/pdf/1707.01083.pdf
+- ShuffleNet: An extremely efficient Convolution Neural Network for Mobile Devices, Zhang et al [[1707.01083]](https://arxiv.org/abs/1707.01083)
+
+#### Misc
+
+- Deep Roots: Improving CNN efficiency with Hierarchical Filter Groups, Ioannou et al [[1605.06489]](https://arxiv.org/abs/1605.06489)
+- Convolution with logarithmic filter groups for Efficient Shallow CNN, Tae Lee et al [[1707.09855]](https://arxiv.org/pdf/1707.09855)
+- Aggregated Residual Transformations for Deep Neural Networks, Xie et al [[1611.05431]](https://arxiv.org/pdf/1611.05431.pdf) (ResNext)
+- Design of Efficient Convolutional Layers using Single Intra-channel Convolution, Topological Subdivisioning and Spatial "Bottleneck" Structure, Wang et al [[1608,04337]](https://arxiv.org/pdf/1608.04337.pdf)
+- QuickNet: Maximizing Efficiency and Efficacy in Deep Architectures, Ghosh [[1701.02291]](https://arxiv.org/pdf/1701.02291)
 
 ## x86 implementations
 
@@ -174,13 +188,3 @@ Papers:
   - Integral Image or [Summed Area Table](https://en.wikipedia.org/wiki/Summed-area_table), a data structure to quickly compute the sum of values of rectangular subsection of an image (O(1) complexity)
       - [Explanation](https://computersciencesource.wordpress.com/2010/09/03/computer-vision-the-integral-image/)
       - Usage in [Viola-Jones object detection framework]https://en.wikipedia.org/wiki/Viola–Jones_object_detection_framework) which allowed real-time object detection in 2001
-
-
-## TODO
-- [AlexNet, Krizhevsky et al](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) and One weird trick to parallelize CNN [[1404.5997]](https://arxiv.org/pdf/1404.5997.pdf)
-- Deep Roots: Improving CNN efficiency with Hierarchical Filter Groups, Ioannou et al [[1605.06489]](https://arxiv.org/abs/1605.06489)
-- Convolution with logarithmic filter groups for Efficient Shallow CNN, Tae Lee et al [[1707.09855]](https://arxiv.org/pdf/1707.09855)
-- ShuffleNet: An extremely efficient Convolution Neural Network for Mobile Devices, Zhang et al [[1707.01083]](https://arxiv.org/abs/1707.01083)
-- Aggregated Residual Transformations for Deep Neural Networks, Xie et al [[1611.05431]](https://arxiv.org/pdf/1611.05431.pdf) (ResNext)
-- Design of Efficient Convolutional Layers using Single Intra-channel Convolution, Topological Subdivisioning and Spatial "Bottleneck" Structure, Wang et al [[1608,04337]](https://arxiv.org/pdf/1608.04337.pdf)
-- QuickNet: Maximizing Efficiency and Efficacy in Deep Architectures, Ghosh [[1701.02291]](https://arxiv.org/pdf/1701.02291)
