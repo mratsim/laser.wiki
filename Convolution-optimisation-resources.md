@@ -152,7 +152,7 @@ Papers:
   - MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications, Howard et al [[1704.04861]](https://arxiv.org/pdf/1704.04861)
       - [Keras implementation](https://github.com/arthurdouillard/keras-mobilenet)
   - Depthwise Separable Convolutions for Neural Machine Translation, Kaiser et al [[1706.03059]](https://arxiv.org/pdf/1706.03059.pdf)
-  - EffNet: an efficient structure for convolutional neural networks [[1801.06434]](https://arxiv.org/pdf/1801.06434.pdf)
+  - EffNet: an efficient structure for convolutional neural networks, Freeman et al [[1801.06434]](https://arxiv.org/pdf/1801.06434.pdf)
       - [Keras implementation](https://github.com/arthurdouillard/keras-effnet)
 
 ### Non-exact convolution schemes
