@@ -88,7 +88,15 @@ Extra MxNxC temporary memory allocation and copying is needed. This is a problem
 
 ### FFT convolution (Fast Fourier transform)
 
+- https://arxiv.org/pdf/1809.07851.pdf
+
 ### Winograd convolution
+
+- https://arxiv.org/pdf/1509.09308.pdf
+
+### Memory Efficient Convolution
+
+- https://arxiv.org/pdf/1706.06873.pdf
 
 ### Separable convolution
 
@@ -158,8 +166,8 @@ Papers:
 ### Non-exact convolution schemes
 
 This section gathers convolution schemes that are deep-learning specific and cannot be re-used for signal processing,
-as their results is not equivalent to the convolution mathematical definition.
-They use either the base convolution or the separable convolution as building blocks, often by having chaining convolutions over a single dimension. Those "grouped convolutions" are also sometimes called bottleneck layer.
+as their result is not equivalent to the convolution mathematical definition.
+They use either the base convolution or the separable convolution as building blocks, often by having chaining convolutions over a single dimension. Those "grouped convolutions" are also sometimes called bottleneck layers.
 
 - [AlexNet, Krizhevsky et al](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) and One weird trick to parallelize CNN [[1404.5997]](https://arxiv.org/pdf/1404.5997.pdf)
   - https://blog.yani.io/filter-group-tutorial/
@@ -173,14 +181,37 @@ They use either the base convolution or the separable convolution as building bl
 - QuickNet: Maximizing Efficiency and Efficacy in Deep Architectures, Ghosh [[1701.02291]](https://arxiv.org/pdf/1701.02291)
 - Convolution with logarithmic filter groups for Efficient Shallow CNN, Tae Lee et al [[1707.09855]](https://arxiv.org/pdf/1707.09855)
 
-## x86 implementations
+## CPU implementations
+- https://github.com/gplhegde/convolution-flavors
+- https://github.com/Maratyszcza/NNPACK
+- Darknet
+- OpenCV
+- TinyDNN: https://github.com/tiny-dnn/tiny-dnn
+
+### x86-only implementations
+
+- https://arxiv.org/pdf/1808.05567.pdf
+- https://github.com/intel/mkl-dnn
+- https://github.com/hfp/libxsmm
+- https://github.com/ColfaxResearch/FALCON
+- https://github.com/ermig1979/Simd
+
+### ARM-only implementations
+
+- uTensor (by an ARM core dev): https://github.com/utensor/utensor deep learning on 256k RAM microcontroller
+- ARM NN by ARM: https://github.com/ARM-software/armnn
+- NCNN by TenCent: https://github.com/Tencent/ncnn
+- Paddle-mobile (ex-Mobile Deep Learning) by Baidu: https://github.com/PaddlePaddle/paddle-mobile
 
 ## Cuda implementations
 
-## ARM implementations
+- https://github.com/eBay/maxDNN
+- https://arxiv.org/pdf/1501.06633.pdf
+- http://arxiv.org/abs/1412.7580
+- https://github.com/NervanaSystems/neon/blob/master/neon/backends/winograd.py
 
 ## Related
 
-  - Integral Image or [Summed Area Table](https://en.wikipedia.org/wiki/Summed-area_table), a data structure to quickly compute the sum of values of rectangular subsection of an image (O(1) complexity)
+- Integral Image or [Summed Area Table](https://en.wikipedia.org/wiki/Summed-area_table), a data structure to quickly compute the sum of values of rectangular subsection of an image (O(1) complexity)
       - [Explanation](https://computersciencesource.wordpress.com/2010/09/03/computer-vision-the-integral-image/)
       - Usage in [Viola-Jones object detection framework]https://en.wikipedia.org/wiki/Viola–Jones_object_detection_framework) which allowed real-time object detection in 2001
