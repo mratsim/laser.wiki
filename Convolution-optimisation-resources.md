@@ -158,24 +158,20 @@ Papers:
 ### Non-exact convolution schemes
 
 This section gathers convolution schemes that are deep-learning specific and cannot be re-used for signal processing,
-as their results is not equivalent to the convolution mathematical definition
-
-#### Grouped convolution
+as their results is not equivalent to the convolution mathematical definition.
+They use either the base convolution or the separable convolution as building blocks, often by having chaining convolutions over a single dimension. Those "grouped convolutions" are also sometimes called bottleneck layer.
 
 - [AlexNet, Krizhevsky et al](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) and One weird trick to parallelize CNN [[1404.5997]](https://arxiv.org/pdf/1404.5997.pdf)
-- https://blog.yani.io/filter-group-tutorial/
-
-#### Shuffled grouped convolution
-
-- ShuffleNet: An extremely efficient Convolution Neural Network for Mobile Devices, Zhang et al [[1707.01083]](https://arxiv.org/abs/1707.01083)
-
-#### Misc
-
+  - https://blog.yani.io/filter-group-tutorial/
+- Going deeper with convolutions, Szegedy et al [[1409.4842]](https://arxiv.org/pdf/1409.4842.pdf
+- Flattened Convolutional Neural Networks for Feedforward Acceleration, Jin et al [[1412.5474]](https://arxiv.org/pdf/1412.5474.pdf)
+  - This is basically separable convolution over depth, height and width
 - Deep Roots: Improving CNN efficiency with Hierarchical Filter Groups, Ioannou et al [[1605.06489]](https://arxiv.org/abs/1605.06489)
-- Convolution with logarithmic filter groups for Efficient Shallow CNN, Tae Lee et al [[1707.09855]](https://arxiv.org/pdf/1707.09855)
+- Design of Efficient Convolutional Layers using Single Intra-channel Convolution, Topological Subdivisioning and Spatial "Bottleneck" Structure, Wang et al [[1608.04337]](https://arxiv.org/pdf/1608.04337.pdf)
 - Aggregated Residual Transformations for Deep Neural Networks, Xie et al [[1611.05431]](https://arxiv.org/pdf/1611.05431.pdf) (ResNext)
-- Design of Efficient Convolutional Layers using Single Intra-channel Convolution, Topological Subdivisioning and Spatial "Bottleneck" Structure, Wang et al [[1608,04337]](https://arxiv.org/pdf/1608.04337.pdf)
+- ShuffleNet: An extremely efficient Convolution Neural Network for Mobile Devices, Zhang et al [[1707.01083]](https://arxiv.org/abs/1707.01083)
 - QuickNet: Maximizing Efficiency and Efficacy in Deep Architectures, Ghosh [[1701.02291]](https://arxiv.org/pdf/1701.02291)
+- Convolution with logarithmic filter groups for Efficient Shallow CNN, Tae Lee et al [[1707.09855]](https://arxiv.org/pdf/1707.09855)
 
 ## x86 implementations
 
