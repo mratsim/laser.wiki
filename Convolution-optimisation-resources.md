@@ -121,8 +121,9 @@ So we can do a 2D spatial convolution first followed by 1D convolution on the co
 
 The savings are significant, for a deep-learning conv2D with the following parameters:
 
-- Image [C_in, H, W] for color/channel input, height, width
-- filter [C_out, C_in, kH, kW] for channel input, channel output, kernel height, kernel width
+- Image `[C_in, H, W]` for color/channel input, height, width
+- filter `[C_out, C_in, kH, kW]` for channel output, channel input, kernel height, kernel width.
+  (output is before input as it avoids a transposition for CHW images or NCHW batched images format)
 
 A normal convolution will require `kH*kW*C_in` per sliding window so for a whole "gray" image `kH*kW*C_in*H*W` and now
 outputting the feature channel: `kH*kW*C_in*H*W*C_out`
