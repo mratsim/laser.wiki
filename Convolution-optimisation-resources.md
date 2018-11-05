@@ -88,6 +88,7 @@ Extra MxNxC temporary memory allocation and copying is needed. This is a problem
 
 ### FFT convolution (Fast Fourier transform)
 
+- https://arxiv.org/pdf/1312.5851
 - https://arxiv.org/pdf/1809.07851.pdf
 
 ### Winograd convolution
