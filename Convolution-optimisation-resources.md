@@ -210,6 +210,11 @@ They use either the base convolution or the separable convolution as building bl
 - http://arxiv.org/abs/1412.7580
 - https://github.com/NervanaSystems/neon/blob/master/neon/backends/winograd.py
 
+## OpenCL implementations
+
+- https://github.com/ARM-software/ComputeLibrary/tree/master/src/core/CL/kernels
+- https://github.com/CNugteren/CLBlast (im2col + GEMM)
+
 ## Related
 
 - Integral Image or [Summed Area Table](https://en.wikipedia.org/wiki/Summed-area_table), a data structure to quickly compute the sum of values of rectangular subsection of an image (O(1) complexity)
