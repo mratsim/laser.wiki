@@ -148,12 +148,12 @@ With real figures a 3x3 kernel with 50 output feature channels:
 Separable convolution is 7.6x more efficient than normal convolution.
 
 Papers:
-  - [Xception: Deep Learning with Depthwise Separable Convolutions, F. Chollet](https://arxiv.org/pdf/1610.02357.pdf)
-  - [MobileNet: ](https://arxiv.org/abs/1704.04861)
+  - Xception: Deep Learning with depthwise separable convolution, Chollet [[1610.02357]](https://arxiv.org/pdf/1610.02357.pdf)
+  - MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications, Howard et al [[1704.04861]](https://arxiv.org/pdf/1704.04861)
       - [Keras implementation](https://github.com/arthurdouillard/keras-mobilenet)
-  - [EffNet: an efficient structure for convolutional neural networks](https://arxiv.org/pdf/1801.06434.pdf)
+  - Depthwise Separable Convolutions for Neural Machine Translation, Kaiser et al [[1706.03059]](https://arxiv.org/pdf/1706.03059.pdf)
+  - EffNet: an efficient structure for convolutional neural networks [[1801.06434]](https://arxiv.org/pdf/1801.06434.pdf)
       - [Keras implementation](https://github.com/arthurdouillard/keras-effnet)
-
 
 ### Grouped convolution
 
@@ -182,8 +182,5 @@ Papers:
 - Convolution with logarithmic filter groups for Efficient Shallow CNN, Tae Lee et al [[1707.09855]](https://arxiv.org/pdf/1707.09855)
 - ShuffleNet: An extremely efficient Convolution Neural Network for Mobile Devices, Zhang et al [[1707.01083]](https://arxiv.org/abs/1707.01083)
 - Aggregated Residual Transformations for Deep Neural Networks, Xie et al [[1611.05431]](https://arxiv.org/pdf/1611.05431.pdf) (ResNext)
-- Xception: Deep Learning with depthwise separable convolution, Chollet [[1610.02357]](https://arxiv.org/pdf/1610.02357.pdf)
-- Depthwise Separable Convolutions for Neural Machine Translation, Kaiser et al [[1706.03059]](https://arxiv.org/pdf/1706.03059.pdf)
 - Design of Efficient Convolutional Layers using Single Intra-channel Convolution, Topological Subdivisioning and Spatial "Bottleneck" Structure, Wang et al [[1608,04337]](https://arxiv.org/pdf/1608.04337.pdf)
-- MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications, Howard et al [[1704.04861]](https://arxiv.org/pdf/1704.04861)
 - QuickNet: Maximizing Efficiency and Efficacy in Deep Architectures, Ghosh [[1701.02291]](https://arxiv.org/pdf/1701.02291)
