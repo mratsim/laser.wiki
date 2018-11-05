@@ -163,7 +163,7 @@ They use either the base convolution or the separable convolution as building bl
 
 - [AlexNet, Krizhevsky et al](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) and One weird trick to parallelize CNN [[1404.5997]](https://arxiv.org/pdf/1404.5997.pdf)
   - https://blog.yani.io/filter-group-tutorial/
-- Going deeper with convolutions, Szegedy et al [[1409.4842]](https://arxiv.org/pdf/1409.4842.pdf
+- Going deeper with convolutions, Szegedy et al [[1409.4842]](https://arxiv.org/pdf/1409.4842.pdf)
 - Flattened Convolutional Neural Networks for Feedforward Acceleration, Jin et al [[1412.5474]](https://arxiv.org/pdf/1412.5474.pdf)
   - This is basically separable convolution over depth, height and width
 - Deep Roots: Improving CNN efficiency with Hierarchical Filter Groups, Ioannou et al [[1605.06489]](https://arxiv.org/abs/1605.06489)
