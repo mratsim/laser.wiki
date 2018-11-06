@@ -212,6 +212,7 @@ They use either the base convolution or the separable convolution as building bl
 - ShuffleNet: An extremely efficient Convolution Neural Network for Mobile Devices, Zhang et al [[1707.01083]](https://arxiv.org/abs/1707.01083)
 - QuickNet: Maximizing Efficiency and Efficacy in Deep Architectures, Ghosh [[1701.02291]](https://arxiv.org/pdf/1701.02291)
 - Convolution with logarithmic filter groups for Efficient Shallow CNN, Tae Lee et al [[1707.09855]](https://arxiv.org/pdf/1707.09855)
+- https://github.com/handong1587/handong1587.github.io/blob/master/_posts/deep_learning/2015-10-09-cnn-compression-acceleration.md
 
 ## CPU implementations
 - https://github.com/gplhegde/convolution-flavors
