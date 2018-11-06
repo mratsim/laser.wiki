@@ -262,5 +262,6 @@ They use either the base convolution or the separable convolution as building bl
 - Convolutional Table Ensemble https://arxiv.org/pdf/1602.04489.pdf
 - Shift: A Zero FLOP, Zero Parameter Alternative to Spatial Convolutions https://arxiv.org/abs/1711.08141
     - https://github.com/alvinwan/shiftresnet-cifar
+    - https://github.com/peterhj/shiftnet_cuda_v2
 
 - https://github.com/ZhishengWang/Embedded-Neural-Network
