@@ -253,3 +253,5 @@ They use either the base convolution or the separable convolution as building bl
 - Integral Image or [Summed Area Table](https://en.wikipedia.org/wiki/Summed-area_table), a data structure to quickly compute the sum of values of rectangular subsection of an image (O(1) complexity)
       - [Explanation](https://computersciencesource.wordpress.com/2010/09/03/computer-vision-the-integral-image/)
       - Usage in [Viola-Jones object detection framework]https://en.wikipedia.org/wiki/Viola–Jones_object_detection_framework) which allowed real-time object detection in 2001
+
+- Convolutional Table Ensemble https://arxiv.org/pdf/1602.04489.pdf
