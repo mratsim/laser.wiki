@@ -165,7 +165,10 @@ The savings are significant, for a deep-learning conv2D with the following param
 - filter `[C_out, C_in, kH, kW]` for channel output, channel input, kernel height, kernel width.
   (output is before input as it avoids a transposition for CHW images or NCHW batched images format)
 
-A normal convolution will require `kH*kW*C_in` per sliding window so for a whole "gray" image `kH*kW*C_in*H*W` and now
+⚠ Direct convolution is implemented as a sliding window over the preallocated output image. In the following
+section we assume a stride of 1 so `H ~= output_H` and `W ~= output_W`.
+
+A normal convolution will require `kH*kW*C_in` operations per sliding window so for a whole "gray" image `kH*kW*C_in*H*W` and now
 outputting the feature channel: `kH*kW*C_in*H*W*C_out`
 
 For a depthwise separable convolution we require:
