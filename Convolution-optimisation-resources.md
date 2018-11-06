@@ -258,6 +258,8 @@ They use either the base convolution or the separable convolution as building bl
       - [Explanation](https://computersciencesource.wordpress.com/2010/09/03/computer-vision-the-integral-image/)
       - Usage in [Viola-Jones object detection framework]https://en.wikipedia.org/wiki/Viola–Jones_object_detection_framework) which allowed real-time object detection in 2001
 
+### TODO
 - Convolutional Table Ensemble https://arxiv.org/pdf/1602.04489.pdf
+- Shift: A Zero FLOP, Zero Parameter Alternative to Spatial Convolutions https://arxiv.org/abs/1711.08141
 
 - https://github.com/ZhishengWang/Embedded-Neural-Network
