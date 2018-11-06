@@ -259,3 +259,5 @@ They use either the base convolution or the separable convolution as building bl
       - Usage in [Viola-Jones object detection framework]https://en.wikipedia.org/wiki/Viola–Jones_object_detection_framework) which allowed real-time object detection in 2001
 
 - Convolutional Table Ensemble https://arxiv.org/pdf/1602.04489.pdf
+
+- https://github.com/ZhishengWang/Embedded-Neural-Network
