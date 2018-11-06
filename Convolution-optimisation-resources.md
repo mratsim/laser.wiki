@@ -98,6 +98,7 @@ Extra MxNxC temporary memory allocation and copying is needed. This is a problem
 ### Memory Efficient Convolution
 
 - https://arxiv.org/pdf/1706.06873.pdf
+    - https://github.com/CSshengxy/MEC
 
 ### kn2row and kn2col
 
