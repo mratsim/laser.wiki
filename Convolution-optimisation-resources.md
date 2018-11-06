@@ -103,6 +103,28 @@ Extra MxNxC temporary memory allocation and copying is needed. This is a problem
 
 - https://arxiv.org/pdf/1704.04428.pdf
 - https://arxiv.org/pdf/1709.03395.pdf
+    - contains on overview of GEMM-based convolutions including
+      1. Extra memory of size O(kH*kW*C_in*H*W) ~ k² expansion
+        - im2col with the following copy strategies {scan, copy - self, copy - long, copy - short}
+          - Buffer of shape [kHkW, [HW, C_in]]
+        - im2row with copy strategies similar to im2col
+          - Buffer of shape [kHkW, [HW, C_in]]
+      2. Extra memory of size O(kH*kW*C_out*H*W) ~ k² expansion
+        - kn2row
+          - Buffer of shape [kHkW, [C_out, HW]]
+        - kn2col
+          - Buffer of shape [kHkW, [C_out, HW]]
+      3. Extra memory of size O(kH*C_in*H*W) and O(kW*C_in*H*W) ~ k expansion
+        - mec (memory efficient convolution)
+        - mec-row
+      4. Extra memory of size O(C_out*H*W) ~ sub-k expansion
+        - accumulating kn2row
+          - Buffer of shape [[H, W], C_out]
+        - accumulating kn2col
+          - Buffer of shape [C_out, [H, W]]
+      5. Extra memory of size O(k*W) ~ sub-k expansion
+        - hole-punching accumulating kn2row
+          - Buffer of shape O(k*W)
 
 ### Separable convolution
 
