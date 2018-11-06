@@ -265,3 +265,4 @@ They use either the base convolution or the separable convolution as building bl
     - https://github.com/peterhj/shiftnet_cuda_v2
 
 - https://github.com/ZhishengWang/Embedded-Neural-Network
+- https://wiki.rice.edu/confluence/download/attachments/4425835/AnkushMSthesis.pdf
