@@ -126,6 +126,9 @@ Extra MxNxC temporary memory allocation and copying is needed. This is a problem
            - hole-punching accumulating kn2row
               - Buffer of shape [k,W]
 
+![kn2row kn2col GoogleNet](https://gist.github.com/mratsim/e3d252f91b62862d04a69c4f91abc753/raw/020eb68fa44a663aff17098d445ed505047a659c/kn2row-googlenet.png)
+![kn2row kn2col VGG16](https://gist.github.com/mratsim/e3d252f91b62862d04a69c4f91abc753/raw/020eb68fa44a663aff17098d445ed505047a659c/kn2row-vgg16.png)
+
 ### Separable convolution
 
 Convolutions are associative, a 2D kernel can sometimes be broken down into 2 1D kernels like so:
