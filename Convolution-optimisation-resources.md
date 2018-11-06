@@ -99,6 +99,10 @@ Extra MxNxC temporary memory allocation and copying is needed. This is a problem
 
 - https://arxiv.org/pdf/1706.06873.pdf
 
+### kn2row and kn2col
+
+- https://arxiv.org/pdf/1709.03395.pdf
+
 ### Separable convolution
 
 Convolutions are associative, a 2D kernel can sometimes be broken down into 2 1D kernels like so:
