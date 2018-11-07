@@ -270,3 +270,4 @@ They use either the base convolution or the separable convolution as building bl
 - https://github.com/ZhishengWang/Embedded-Neural-Network
 - https://wiki.rice.edu/confluence/download/attachments/4425835/AnkushMSthesis.pdf
 - https://itpeernetwork.intel.com/myth-busted-general-purpose-cpus-cant-tackle-deep-neural-network-training/
+- http://proceedings.mlr.press/v80/zhang18d/zhang18d.pdf
