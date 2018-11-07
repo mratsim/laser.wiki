@@ -41,7 +41,7 @@ A naive convolution of a matrix MxN with a filter k<sub>1</sub>xk<sub>2</sub> ha
 O(MNk<sub>1</sub>k<sub>2</sub>) with data requirements of O(MN). So theoretically like GEMM (matrix multiplication also called dense, linear or affine layer) and unlike many other
 deep learning operations, convolutions are compute-bound and not memory-bound.
 
-See [roofline model](http://crd.lbl.gov/departments/computer-science/PAR/research/roofline/introduction/) and the [presentation](https://pdfs.semanticscholar.org/3df8/b539ddc617992a13dc61ae68149b52410c9a.pdf)
+See [roofline model](http://crd.lbl.gov/departments/computer-science/PAR/research/roofline/introduction/) and this [presentation](https://pdfs.semanticscholar.org/3df8/b539ddc617992a13dc61ae68149b52410c9a.pdf)
 ![arithmetic intensity](https://gist.github.com/mratsim/e3d252f91b62862d04a69c4f91abc753/raw/636cf59aacd4183e964cae1b083b80e7980c4144/roofline_model.png)
 
 Concretely that means that by using register blocking and cache blocking techniques to keep data in CPU cache we can seriously improve CPU performance similar compared to a naive implementation.
