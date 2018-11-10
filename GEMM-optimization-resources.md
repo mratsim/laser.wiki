@@ -22,3 +22,6 @@ Very Small Matrices
 - https://www.codeproject.com/Articles/1169319/Reducing-Packing-Overhead-in-Matrix-Matrix-Multipl
 - https://www.icl.utk.edu/files/publications/2017/icl-utk-1032-2017.pdf
 - https://devblogs.nvidia.com/cutlass-linear-algebra-cuda/
+- Automatic Generation of Fast BLAS3-GEMM:
+A Portable Compiler Approach,
+    - http://www.cse.unsw.edu.au/~jingling/papers/cgo17.pdf
