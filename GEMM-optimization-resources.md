@@ -25,3 +25,4 @@ Very Small Matrices
 - Automatic Generation of Fast BLAS3-GEMM:
 A Portable Compiler Approach,
     - http://www.cse.unsw.edu.au/~jingling/papers/cgo17.pdf
+- http://www.cs.utexas.edu/users/flame/pubs/bamarker_thesis.pdf
