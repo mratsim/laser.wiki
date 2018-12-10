@@ -207,6 +207,10 @@ For [`choice`](https://github.com/numpy/numpy/blob/9297bd786f88c339ff421f74be5cf
 
 Note there is also Numpy multinomial that uses repeated binomial sampling but that doesn't match our need: [Numpy multinomial](https://github.com/numpy/numpy/blob/9297bd786f88c339ff421f74be5cf5ebc5fe2e2b/numpy/random/mtrand/mtrand.pyx#L4541-L4652)
 
+Implementation of [searchsorted](https://github.com/numpy/numpy/blob/c2372aff1ea85e8e1d64d8b5ced7e362fd0f4a5a/numpy/core/src/multiarray/item_selection.c#L1634-L1782) and [Numpy binsearch](https://github.com/numpy/numpy/blob/464f79eb1d05bf938d16b49da1c39a4e02506fa3/numpy/core/src/npysort/binsearch.c.src#L39-L82)
+
+Equivalent [CUDA code](https://github.com/aliutkus/pytorch_searchsorted/blob/86dc056ba75883abf2f25e0907299fc24fadba4a/src/searchsorted_cuda_kernel.cu#L39-L129)
+
 
 #### PyTorch
 
