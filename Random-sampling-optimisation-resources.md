@@ -216,6 +216,10 @@ Equivalent [CUDA code](https://github.com/aliutkus/pytorch_searchsorted/blob/86d
 
 PyTorch uses either the [alias method](https://github.com/pytorch/pytorch/blob/b039a715ce4e9cca82ae3bf72cb84652957b2844/aten/src/TH/generic/THTensorRandom.cpp#L136-L246) or [CDF + binary search](https://github.com/pytorch/pytorch/blob/b039a715ce4e9cca82ae3bf72cb84652957b2844/aten/src/TH/generic/THTensorRandom.cpp#L247-L423)
 
+#### Tensorflow
+
+https://github.com/tensorflow/tensorflow/blob/125bf1dbb76c05bf5f88f14e77387ce35f986621/tensorflow/core/kernels/multinomial_op.cc
+
 ## Normal distribution
 
 TODO
