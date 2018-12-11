@@ -4,7 +4,7 @@ For example for text generation with a 4-character model "abcd", the network mig
 
 Now imagine that we instead have a vocabulary of a hundred thousands of words to sample from and here is the need for scalable performance.
 
-## Multinomial distribution
+## Multinomial distribution - Weighted Random sampling
 
 ### Use case
 This is a critical distribution to optimise and the one used to sample next words or characters in NLP text generation.
@@ -18,12 +18,17 @@ It is the generalisation of the binomial distribution where for example probabil
 
 #### In research
 
+Papers
+  - [Random Sampling from Databases](http://db.cs.berkeley.edu/papers/UCB-PhD-olken.pdf), 1993, Olken
+    - p22 goes over Acceptance/Rejection sampling, Partial Sum Trees (Wong et al), Alias Method
+
 Let's start with the main ones:
   - Linear search
   - Binary search on top of the cumulative distribution (see http://www.keithschwarz.com/darts-dice-coins/)
   - [Alias method](https://en.wikipedia.org/wiki/Alias_method)
   - [Using Fenwick trees](https://www.cs.utexas.edu/~rofuyu/papers/nomad-lda-www.pdf) (A Scalable Asynchronous Distributed Algorithm for
 Topic Modeling, state-of-the-art, scalable to billions of words and parallel)
+    - Data structure largely inspired by [An Efficient Method for Weighted Sampling without Replacement](https://www.researchgate.net/profile/Malcolm_Easton/publication/220617264_An_Efficient_Method_for_Weighted_Sampling_Without_Replacement/links/0a85e53a492355b285000000/An-Efficient-Method-for-Weighted-Sampling-Without-Replacement.pdf), 1980, Wong et al
     - [Parallel Prefix Sum](https://en.wikipedia.org/wiki/Prefix_sum)
     - [Heaps for incremental computation](https://timvieira.github.io/blog/post/2016/11/21/heaps-for-incremental-computation/) and [code](https://gist.github.com/timvieira/da31b56436045a3122f5adf5aafec515)
         ```python
@@ -219,6 +224,27 @@ PyTorch uses either the [alias method](https://github.com/pytorch/pytorch/blob/b
 #### Tensorflow
 
 https://github.com/tensorflow/tensorflow/blob/125bf1dbb76c05bf5f88f14e77387ce35f986621/tensorflow/core/kernels/multinomial_op.cc
+
+### Reservoir sampling - one-pass sampling over the data
+
+It is also possible to do weighted sampling in one pass over a stream of unknown length
+with a technique called reservoir sampling.
+  - [Wikipedia](https://en.wikipedia.org/wiki/Reservoir_sampling)
+  - [Cloudera article](https://blog.cloudera.com/blog/2013/04/hadoop-stratified-randosampling-algorithm/)
+  - [Excellent article with an easy example to follow](https://gregable.com/2007/10/reservoir-sampling.html)
+
+Papers:
+  - [Random Sampling with a reservoir](https://www.cs.umd.edu/~samir/498/vitter.pdf), 1985, Vitter
+  - [An efficient algorithm for sequentiam random sampling](https://www.researchgate.net/profile/Jeffrey_Vitter/publication/278627791_An_efficient_algorithm_for_sequential_random_sampling/links/5747b27508aef66a78b08012/An-efficient-algorithm-for-sequential-random-sampling.pdf), 1987, Vitter
+    - Introduces gap sampling
+  - [Weighted Random Sampling](https://pdfs.semanticscholar.org/6798/85127be7c2b6fd0bb0de40ea148629235ccc.pdf), 2005, Efraimidis
+  - [Weighted Random Sampling over Data streams](https://arxiv.org/pdf/1012.0256.pdf), 2010, Efraimidis
+  - [Weighted random sampling without replacement from data streams](https://arxiv.org/pdf/1506.01747), 2016, Braverman
+  - [Accelerating Weighted Random Sampling without replacement](https://www.ethz.ch/content/dam/ethz/special-interest/baug/ivt/ivt-dam/vpl/reports/1101-1200/ab1141.pdf), 2016, Muller
+
+Articles:
+  - [Fast reservoir sampling with gap sampling](http://erikerlandson.github.io/blog/2015/11/20/very-fast-reservoir-sampling/)
+
 
 ## Normal distribution
 
