@@ -254,3 +254,8 @@ TODO
 - [Polar method](https://en.wikipedia.org/wiki/Marsaglia_polar_method)
 - [Ziggurat algorithm](https://en.wikipedia.org/wiki/Ziggurat_algorithm)
 
+## Importance sampling for deep learning
+
+- https://github.com/idiap/importance-sampling
+- Not all samples are created equal: https://arxiv.org/abs/1803.00942
+- Baised importance sampling: https://arxiv.org/abs/1706.00043
